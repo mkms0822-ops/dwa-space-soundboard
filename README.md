@@ -14,9 +14,9 @@ DWA防災情報センターのXスペース配信で使う音声ボードです�
 - **効果音・BGM**：拍手、チャイム、正解・不正解、ドラムロール、ジングル、黙とう用の鐘、休憩BGMなど23種類
 - **進行セリフ**：今後のスペースでも使える10本
 - **マイ音声**：スマホにある音声ファイルを追加できます（そのブラウザだけに保存）
-- 声は F1／F2 の2種類から選べます
+- 声は春日部つむぎ（VOICEVOX）です
 
 ## クレジット
 
-- 音声：[Style-Bert-VITS2](https://github.com/litagin02/Style-Bert-VITS2) の [JVNVコーパスモデル](https://huggingface.co/litagin/style_bert_vits2_jvnv)（jvnv-F1-jp／jvnv-F2-jp）で生成した合成音声です。ライセンスは [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ja) です。
+- 音声：VOICEVOX:春日部つむぎ（[利用規約](https://tsumugi-official.studio.site/rule)）
 - 効果音・BGM：このアプリ用に作ったオリジナルです。
